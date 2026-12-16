@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Bimpong Emmanuel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-brand">Bimpong Emmanuel</div>
+            <button class="hamburger" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="Profile 2.jpg" alt="Bimpong Emmanuel - Graphics Designer" class="profile-img">
+                </div>
+                <div class="about-text">
+                    <p>I am a passionate graphics designer with a keen eye for detail and a love for creating visually stunning designs. My design philosophy revolves around blending creativity with functionality to deliver impactful visuals that tell a story.</p>
+                    <p>With years of experience in the field, I specialize in creating compelling visual solutions that help brands connect with their audience and achieve their goals. I believe that great design is not just about aesthetics—it's about communication, storytelling, and creating meaningful connections.</p>
+                    <p>My expertise spans across various design disciplines including branding, digital graphics, print design, and user interface design. I work closely with clients to understand their vision and transform it into beautiful, effective designs that drive results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Bimpong Emmanuel. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-open');
+            hamburger.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
